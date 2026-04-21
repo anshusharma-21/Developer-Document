@@ -1,0 +1,86 @@
+ body {
+  font-family: Arial, sans-serif;
+  background: #f5f6f8;
+  margin: 0;
+  padding: 0;
+}
+
+
+.header {
+  background: white;
+  padding: 20px;
+  border-bottom: 1px solid #ddd;
+}
+
+.header h1 {
+  margin: 0;
+}
+
+
+.profile {
+  margin: 20px;
+  padding: 20px;
+ 
+}
+
+.profile h2 {
+  margin-bottom: 10px;
+  
+}
+
+.profile h4 {
+  margin-top: 20px;
+  color: black;
+}
+
+
+.badge {
+  display: inline-block;
+  margin-top: 5px;
+  padding: 3px 6px;
+  border-radius: 20px;
+  font-size: 15px;
+  color: green;
+  font-weight: bold;
+}
+
+.job-list {
+  margin: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.job-card {
+  background: white;
+  max-width: 1150px;
+  padding: 20px; 
+  border: 1px solid #eee;
+ 
+}
+
+.job-board {
+  margin : 30px;
+}
+
+
+.salary {
+  font-weight: bold;
+}
+
+
+.hot {
+  color: red;
+  font-size: 20px;
+  margin-left: 10px;
+}
+
+
+.footer {
+  text-align: center;
+  padding: 15px;
+  background: white;
+  margin-top: 20px;
+}
+ 
+

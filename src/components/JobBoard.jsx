@@ -1,0 +1,20 @@
+import JobCard from "./JobCard";
+import { jobs } from "../data";
+
+const JobBoard = () => {
+  return (
+    <>
+      <div className = "job-board">
+
+      <h2>Current Openings</h2>
+      </div>
+      <div className="job-list">
+        {jobs.map((job) => (
+          <JobCard key={job.id} job={job} />
+        ))}
+      </div>
+    </>
+  );
+};
+
+export default JobBoard;
